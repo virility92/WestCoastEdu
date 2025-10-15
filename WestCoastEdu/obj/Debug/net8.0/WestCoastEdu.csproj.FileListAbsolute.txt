@@ -1,0 +1,14 @@
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\bin\Debug\net8.0\WestCoastEdu.exe
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\bin\Debug\net8.0\WestCoastEdu.deps.json
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\bin\Debug\net8.0\WestCoastEdu.runtimeconfig.json
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\bin\Debug\net8.0\WestCoastEdu.dll
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\bin\Debug\net8.0\WestCoastEdu.pdb
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\obj\Debug\net8.0\WestCoastEdu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\obj\Debug\net8.0\WestCoastEdu.AssemblyInfoInputs.cache
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\obj\Debug\net8.0\WestCoastEdu.AssemblyInfo.cs
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\obj\Debug\net8.0\WestCoastEdu.csproj.CoreCompileInputs.cache
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\obj\Debug\net8.0\WestCoastEdu.dll
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\obj\Debug\net8.0\refint\WestCoastEdu.dll
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\obj\Debug\net8.0\WestCoastEdu.pdb
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\obj\Debug\net8.0\WestCoastEdu.genruntimeconfig.cache
+C:\Users\oskar\Downloads\WestCoastEdu_NET8_Updated\obj\Debug\net8.0\ref\WestCoastEdu.dll

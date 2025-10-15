@@ -1,0 +1,29 @@
+{
+  "Courses": [
+    {
+      "Id": "f216fb3e-0780-4150-9f5c-8caf6514cae9",
+      "CourseNumber": "abc123",
+      "Title": "Javascript",
+      "DurationWeeks": 10,
+      "StartDate": "2025-10-18T00:00:00",
+      "EndDate": "2025-12-27T00:00:00",
+      "TeacherId": null,
+      "Students": [],
+      "Ratings": [],
+      "AverageRating": 0
+    }
+  ],
+  "Teachers": [
+    {
+      "SubjectArea": "Javascript",
+      "CourseIds": [],
+      "Id": "245c277e-8157-406d-80b7-83eeeeb54131",
+      "FirstName": "Anders",
+      "LastName": "Nilsson",
+      "Phone": "",
+      "Address": "",
+      "PostalCode": "",
+      "City": ""
+    }
+  ]
+}
